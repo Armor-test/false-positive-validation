@@ -11,4 +11,4 @@ Used to validate that genai regex patterns do NOT produce false positives.
 - `build.gradle` — Spring Boot project
 - `src/` — simple Spring Boot application
 
-This repo mimics `adp-dit/aap-image_build` which was incorrectly tagged  because `pipeline` matched the Hugging Face regex.
+This repo mimics `adp-dit/aap-image_build` which was incorrectly tagged `genai.hugging-face` because `pipeline` matched the Hugging Face regex.
